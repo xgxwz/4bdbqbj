@@ -1,0 +1,28 @@
+var nolist = {
+	noteList:[
+		{
+			title: "day1",
+			content: "轩哥QQ：211611411",
+			timeStamp: 1487511417459,
+			background: "#cdfbcd"
+		},
+		{
+			title: "day2",
+			content: "轩哥QQ：211611411",
+			timeStamp: 1488715557459,
+			background: "#fcc"
+		},
+		{
+			title: "day3",
+			content: "轩哥QQ：211611411",
+			timeStamp: 1488723517459,
+			background: "#eee4c9"
+		},
+		{
+			title: "day4",
+			content: "轩哥QQ：211611411",
+			timeStamp: 1488721017459,
+			background: "#ffa"
+		}
+	]
+}
